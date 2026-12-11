@@ -7,16 +7,16 @@
   </style>
       <text x="16" y="22" class="title">Most Used Languages</text>
       <text x="16" y="39" class="small">Authored code changes · public commits</text>
-      <g transform="translate(0 9)"><rect x="16" y="43" width="170.43" height="8" fill="#B07219"/><rect x="186.43164766174004" y="43" width="64.03" height="8" fill="#F1E05A"/><rect x="250.46551170616283" y="43" width="19.86" height="8" fill="#3572A5"/><rect x="270.32392004851306" y="43" width="10.98" height="8" fill="#4F5D95"/><rect x="281.30271934935377" y="43" width="8.58" height="8" fill="#A97BFF"/><rect x="289.8809764449888" y="43" width="14.12" height="8" fill="#30363D"/></g>
+      <g transform="translate(0 9)"><rect x="16" y="43" width="170.13" height="8" fill="#B07219"/><rect x="186.1349779901603" y="43" width="63.38" height="8" fill="#F1E05A"/><rect x="249.51992655540124" y="43" width="20.90" height="8" fill="#3572A5"/><rect x="270.4211294461053" y="43" width="10.87" height="8" fill="#4F5D95"/><rect x="281.2886702290436" y="43" width="8.49" height="8" fill="#A97BFF"/><rect x="289.7799957628116" y="43" width="14.22" height="8" fill="#30363D"/></g>
       <g><circle cx="21" cy="72" r="4" fill="#B07219"/>
         <text x="32" y="76" class="label">Java</text>
-        <text x="304" y="76" text-anchor="end" class="small">59.2%</text><circle cx="21" cy="92" r="4" fill="#F1E05A"/>
+        <text x="304" y="76" text-anchor="end" class="small">59.1%</text><circle cx="21" cy="92" r="4" fill="#F1E05A"/>
         <text x="32" y="96" class="label">JavaScript</text>
-        <text x="304" y="96" text-anchor="end" class="small">22.2%</text><circle cx="21" cy="112" r="4" fill="#3572A5"/>
+        <text x="304" y="96" text-anchor="end" class="small">22.0%</text><circle cx="21" cy="112" r="4" fill="#3572A5"/>
         <text x="32" y="116" class="label">Python</text>
-        <text x="304" y="116" text-anchor="end" class="small">6.9%</text><circle cx="21" cy="132" r="4" fill="#4F5D95"/>
+        <text x="304" y="116" text-anchor="end" class="small">7.3%</text><circle cx="21" cy="132" r="4" fill="#4F5D95"/>
         <text x="32" y="136" class="label">PHP</text>
         <text x="304" y="136" text-anchor="end" class="small">3.8%</text><circle cx="21" cy="152" r="4" fill="#A97BFF"/>
         <text x="32" y="156" class="label">Kotlin</text>
-        <text x="304" y="156" text-anchor="end" class="small">3.0%</text></g>
+        <text x="304" y="156" text-anchor="end" class="small">2.9%</text></g>
     </svg>
