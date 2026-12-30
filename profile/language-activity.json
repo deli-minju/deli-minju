@@ -3,14 +3,14 @@
   "username": "deli-minju",
   "metric": "changed lines (additions + deletions), excluding merge commits",
   "totals": {
-    "Java": 50194,
+    "Java": 50851,
     "JavaScript": 25626,
-    "SQL": 805,
+    "SQL": 807,
     "Kotlin": 2505,
     "Python": 6166,
     "Shell": 895,
     "PHP": 3206,
-    "TypeScript": 10808
+    "TypeScript": 11172
   },
   "processedCommits": {
     "9bf020fa31e7f7ccfe99940c89e6fb60c482efc2": true,
@@ -859,7 +859,17 @@
     "e1377a721532a47a2f37926d6b71e1163584812d": true,
     "1ad6faaa5b64534926b76cfb6e6e1aabc2671488": true,
     "63ade55ff0ac8a2d83066a3e172ab1521ab4038d": true,
-    "faee58411db8c947078b912cd3dc3d6978c96404": true
+    "faee58411db8c947078b912cd3dc3d6978c96404": true,
+    "f36ee8f4438d7902a395387568b9aedf96924c36": true,
+    "2949a1fcbdd506313951d2aecc56de5dbf8a81ab": true,
+    "9d5ac1c298f3dc3be09bb323308ce706868c7849": true,
+    "aa5785b323c2498f40d18a5aa78906e5e3496250": true,
+    "6267fcdccbb342433cb4a1dadc77aafa6fa242ed": true,
+    "4b9c928919baa51bac6a8579deed069c47da1947": true,
+    "4201a0b092e259165148a894402ed8cc3955df1e": true,
+    "587a961c9de4e00293587646fe2d84bfbe7bb0f4": true,
+    "bb56c33b338a8050ae45f981f734aa1663eac9f9": true,
+    "d7d4a7865314522d6dfcd2c04baa4a11cf0f10b2": true
   },
-  "updatedAt": "2026-12-29T23:53:20.809Z"
+  "updatedAt": "2026-12-30T23:56:57.208Z"
 }
