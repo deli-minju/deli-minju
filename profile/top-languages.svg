@@ -7,14 +7,14 @@
   </style>
       <text x="16" y="22" class="title">Most Used Languages</text>
       <text x="16" y="39" class="small">Authored code changes · public commits</text>
-      <g transform="translate(0 9)"><rect x="16" y="43" width="144.67" height="8" fill="#B07219"/><rect x="160.67427984352153" y="43" width="72.91" height="8" fill="#F1E05A"/><rect x="233.58185482277628" y="43" width="31.79" height="8" fill="#3178C6"/><rect x="265.3668945351088" y="43" width="17.54" height="8" fill="#3572A5"/><rect x="282.9095507171928" y="43" width="9.12" height="8" fill="#4F5D95"/><rect x="292.03082151183463" y="43" width="11.97" height="8" fill="#D0D7DE"/></g>
+      <g transform="translate(0 9)"><rect x="16" y="43" width="144.26" height="8" fill="#B07219"/><rect x="160.26241910221933" y="43" width="72.70" height="8" fill="#F1E05A"/><rect x="232.96243978840982" y="43" width="32.51" height="8" fill="#3178C6"/><rect x="265.476875794202" y="43" width="17.49" height="8" fill="#3572A5"/><rect x="282.9695912999793" y="43" width="9.10" height="8" fill="#4F5D95"/><rect x="292.064895534738" y="43" width="11.94" height="8" fill="#D0D7DE"/></g>
       <g><circle cx="21" cy="72" r="4" fill="#B07219"/>
         <text x="32" y="76" class="label">Java</text>
-        <text x="304" y="76" text-anchor="end" class="small">50.2%</text><circle cx="21" cy="92" r="4" fill="#F1E05A"/>
+        <text x="304" y="76" text-anchor="end" class="small">50.1%</text><circle cx="21" cy="92" r="4" fill="#F1E05A"/>
         <text x="32" y="96" class="label">JavaScript</text>
-        <text x="304" y="96" text-anchor="end" class="small">25.3%</text><circle cx="21" cy="112" r="4" fill="#3178C6"/>
+        <text x="304" y="96" text-anchor="end" class="small">25.2%</text><circle cx="21" cy="112" r="4" fill="#3178C6"/>
         <text x="32" y="116" class="label">TypeScript</text>
-        <text x="304" y="116" text-anchor="end" class="small">11.0%</text><circle cx="21" cy="132" r="4" fill="#3572A5"/>
+        <text x="304" y="116" text-anchor="end" class="small">11.3%</text><circle cx="21" cy="132" r="4" fill="#3572A5"/>
         <text x="32" y="136" class="label">Python</text>
         <text x="304" y="136" text-anchor="end" class="small">6.1%</text><circle cx="21" cy="152" r="4" fill="#4F5D95"/>
         <text x="32" y="156" class="label">PHP</text>
